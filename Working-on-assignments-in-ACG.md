@@ -26,7 +26,7 @@ This will give you access to the base code and create a private repository where
 
 This will clone an empty repository. To get the base code for the assignments, you will need to
 1. **Only once**: add the base repository as a new "remote":  
-`git remote add upstream https://github.com/cs440-epfl/nori-base-2023.git`  (or using the SSH variant).
+`git remote add upstream https://github.com/cs440-epfl/nori-base-2024.git`  (or using the SSH variant).
 2. **Pull the code from the base repository**: `git pull upstream master`
 
 The second command will also have to be run to pull changes to the base repository (e.g. code related to new homeworks). 
@@ -37,17 +37,17 @@ In case you don't want to use git on the command line, there are several visual 
 
 Note: 
 ```diff
-- Your repository contains your own solutions, so it is not OK to make them available online in any form.
+- Your repository contains your own solutions, so you should NOT make them available online in any form.
 ```
-In particular, don't publicly fork the <tt>nori</tt> base project!
+In particular, do NOT publicly fork the <tt>nori</tt> base project!
 
 ## 💻 Working on the assignments
 
-Your repository is now setup, and you can start working on the homeworks. Note that **all homeworks** will use the same private repository that you just created.
+Your repository is now setup, and you can start working on the homeworks. Note that **all homeworks** will use the same private repository that you just cloned.
 
-While implementing your solutions, don't forget to commit, push, and check the **build status periodically**.
+While implementing your solutions, don't forget to commit, push, and check the build status periodically.
 
-Every assignment requires writing a small **report**. A template file is provided in `results/homework-#/report.hml`. Please add your answers in place, and commit them along with the rest of your code.
+Every assignment requires writing a small **report**. The assignment grade depends on both your code and your report. A template file is provided in `results/homework-#/report.hml`. Please answer any text questions in the report and commit them along with the rest of your code.
 
 ## ⬆️ Submitting on Moodle
 
@@ -66,7 +66,7 @@ For convenience, we ask you to submit a direct link to the state of your report 
 `https://github.com/cs440-epfl/cs440-2023-<username>/blob/<the commit identifier>/results/homework-<assignment-number>/report.html`
 4. Copy this URL and submit it on the Moodle homework page.
 
-Note that the following **cannot** be accepted, as they do not uniquely identify a specific state:
+Note that the following cannot be accepted, as they do not uniquely identify a specific state:
 
 - ❌   A link to a branch or tag: `https://github.com/cs440-epfl/cs440-2023-<username>/blob/master/results/homework-1/report.html`
 - ❌   A link to the base repository: `https://github.com/cs440-epfl/nori-base-2023/blob/17f31bff65f3476ec3f94685b68ddafeca92b431/results/homework-1/report.html`
@@ -77,4 +77,4 @@ Note that the following **cannot** be accepted, as they do not uniquely identify
 
 ---
 
-👏 You're all set! Please continue with [the next tutorial](https://github.com/cs440-epfl/nori-base-2023/wiki/Continuous-Integration) to receive continuous, automatic feedback on your implementation.
+👏 You're all set! 
